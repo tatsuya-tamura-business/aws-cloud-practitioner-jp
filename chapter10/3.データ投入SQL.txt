@@ -1,0 +1,4 @@
+INSERT INTO employee (id, name, age)
+VALUES('1', 'dev1', 20),
+('2', 'dev2', 30),
+('3', 'dev3', 40);
